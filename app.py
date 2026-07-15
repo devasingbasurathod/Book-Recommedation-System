@@ -8,7 +8,7 @@ st.title("📚 Book Recommendation System")
 st.write("Find books similar to your favorite book using NLP.")
 
 # Load Data
-books = pickle.load(open("books.pkl", "wb"))
+books = pickle.load(open("books.pkl", "rb"))
 similarity = pickle.load(open("similarity.pkl", "rb"))
 
 # Book List
